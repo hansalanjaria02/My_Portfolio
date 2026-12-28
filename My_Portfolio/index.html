@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-width: 320px;
+      margin: 0;
+      padding: 15px;
+      color: white;
+      background-color: white;
+    }
+
+    .portfolio-container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 15px;
+      border: 2px solid black;
+      background-color: #000435;
+      overflow-wrap: break-word;
+    }
+
+    .header1 {
+      background-color: rgb(5, 5, 44);
+      padding: 10px;
+    }
+
+    .header-title {
+      background-color: black;
+      color: #ffc107;
+      padding: 8px;
+      margin: 0 0 15px;
+      font-size: 30px;
+    }
+
+    .profile-img {
+      display: block;
+      width: 200px;
+      max-width: 100%;
+      height: auto;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 50%;
+      margin: 0 auto;
+    }
+
+    .intro p {
+      font-size: 20px;
+      text-align: justify;
+    }
+
+    .heading {
+      background-color: #46b6fb;
+      color: black;
+      padding: 8px;
+      margin: 15px 0 10px;
+    }
+
+    main p,
+    main li {
+      font-size: 22px;
+      font-weight: 500;
+    }
+
+    main p {
+      text-align: justify;
+    }
+
+    /* Tablet */
+    @media (max-width: 991.98px) {
+      .header-title {
+        font-size: 26px;
+      }
+
+      .intro p,
+      main p,
+      main li {
+        font-size: 18px;
+      }
+    }
+
+    /* Mobile */
+    @media (max-width: 767.98px) {
+      body {
+        padding: 8px;
+      }
+
+      .portfolio-container,
+      .header1 {
+        padding: 8px;
+      }
+
+      .header-title {
+        font-size: 20px;
+        text-align: center;
+      }
+
+      .profile-img {
+        width: 150px;
+      }
+
+      .intro {
+        text-align: center;
+      }
+
+      .intro h2 {
+        font-size: 22px;
+      }
+
+      .intro h4 {
+        font-size: 18px;
+      }
+
+      .heading {
+        font-size: 20px;
+      }
+
+      .intro p,
+      main p,
+      main li {
+        font-size: 16px;
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="portfolio-container">
+
+    <header class="header1">
+      <h1 class="header-title">HANSAL KAUSHANGKUMAR ANJARIA</h1>
+
+      <div class="row align-items-center g-0">
+        <div class="col-12 col-md-3 mb-3 mb-md-0">
+          <img src="photo1.jpeg" class="profile-img" alt="Profile Photo" />
+        </div>
+
+        <div class="col-12 col-md-9 intro">
+          <h2>Hi, I'm Hansal Anjaria!</h2>
+          <h4 class="text-warning">Aspiring Full Stack Developer</h4>
+          <p class="fw-medium">
+            I am an M.Sc. IT student passionate about web development and
+            modern technologies. Currently, I am learning the MERN Stack and
+            building my development skills. I enjoy creating web applications,
+            exploring new technologies and solving real-world problems.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <h2 class="heading fw-bold">About Me&#128512;</h2>
+        <p>
+          I am a passionate and dedicated IT student currently pursuing M.Sc.
+          in Information Technology at GLS University. I have a strong
+          interest in Full Stack Web Development and enjoy learning new
+          technologies and building web applications. I am currently
+          developing my skills in the MERN Stack, including MongoDB,
+          Express.js, React.js, and Node.js. I am eager to gain practical
+          industry experience, improve my technical knowledge, and grow as a
+          software developer.
+        </p>
+      </section>
+
+      <section>
+        <h2 class="heading fw-bold">Education</h2>
+        <ul>
+          <li>M.Sc. IT (Pursuing) - 2025-2027</li>
+          <li>Master of Business Administration - MBA</li>
+          <li>12th Standard: HSC</li>
+          <li>10th Standard: SSC</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="heading fw-bold">Hobbies</h2>
+        <ul>
+          <li>Cricket</li>
+          <li>Music</li>
+          <li>Books</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="heading fw-bold">My Skills</h2>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>Bootstrap</li>
+          <li>JavaScript</li>
+          <li>React JS</li>
+          <li>Node.js</li>
+          <li>Express.js</li>
+          <li>MongoDB</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2 class="heading fw-bold">Projects</h2>
+        <ul>
+          <li>Smart Parking Finder</li>
+          <li>Care Connect – Hospital Management System</li>
+          <li>Personal Portfolio</li>
+          <li>Tic-Toe game using Javascipt</li>
+          <li>Calculator Using React Js</li
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+        &#128222;-9428191491
+        &#9993;&#65039;-hansal.anjaria@gmail.com
+    </footer>
+
+  </div>
+
+</body>
+</html>
